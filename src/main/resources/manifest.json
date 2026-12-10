@@ -10,7 +10,7 @@
     }
   ],
   "Website": "https://github.com/ryvrook/Hytale-RestAPI",
-  "ServerVersion": ">=0.7.0",
+  "ServerVersion": ">=0.8.0",
   "Dependencies": {},
   "OptionalDependencies": {
     "Ryvrook:TrackerAPI": ">=1.1.0",

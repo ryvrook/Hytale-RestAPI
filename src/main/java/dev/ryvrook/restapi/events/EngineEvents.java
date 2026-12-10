@@ -26,7 +26,7 @@ import com.hypixel.hytale.server.core.universe.world.World;
 import com.hypixel.hytale.server.core.universe.world.events.AddWorldEvent;
 import com.hypixel.hytale.server.core.universe.world.events.RemoveWorldEvent;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import com.hypixel.hytale.server.npc.entities.NPCEntity;
+import com.hypixel.hytale.server.npc.components.NPCComponent;
 import org.joml.Vector3d;
 
 import java.util.ArrayList;
@@ -264,7 +264,7 @@ public final class EngineEvents {
             if (!EventsSettings.NPC_DEATHS.get()) {
                 return;
             }
-            NPCEntity npc = store.getComponent(ref, NPCEntity.getComponentType());
+            NPCComponent npc = store.getComponent(ref, NPCComponent.getComponentType());
             if (npc == null) {
                 return;
             }
@@ -321,7 +321,7 @@ public final class EngineEvents {
                 d.addProperty("killerUuid", String.valueOf(p.getUuid()));
                 return;
             }
-            NPCEntity npc = store.getComponent(k, NPCEntity.getComponentType());
+            NPCComponent npc = store.getComponent(k, NPCComponent.getComponentType());
             if (npc != null) {
                 d.addProperty("killerNpc", npc.getNPCTypeId());
             }

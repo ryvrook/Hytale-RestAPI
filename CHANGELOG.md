@@ -3,6 +3,13 @@
 Every notable change to RestAPI is recorded here. The format follows Keep a Changelog and the project uses
 semantic versioning.
 
+## 0.4.0 - 2026-12-10
+
+### Changed
+
+- Built for Hytale 0.8.0 and needs it. Settings are unchanged, so updating is a jar swap.
+- NPC deaths and kills in the event feed read the NPC type from the new NPC component.
+
 ## 0.3.2 - 2026-10-20
 
 ### Fixed

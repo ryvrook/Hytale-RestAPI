@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "dev.ryvrook"
-version = "0.3.2"
+version = "0.4.0"
 
 java {
     toolchain {
@@ -14,7 +14,7 @@ java {
 // Which Hytale server artifact to compile against. Defaults live in gradle.properties
 // and can be overridden with -Phytale_channel=release -Phytale_version=0.7.1
 val hytaleChannel = (project.findProperty("hytale_channel") as String?)?.trim() ?: "release"
-val hytaleVersion = (project.findProperty("hytale_version") as String?)?.trim() ?: "0.7.1"
+val hytaleVersion = (project.findProperty("hytale_version") as String?)?.trim() ?: "0.8.0"
 require(hytaleChannel == "release" || hytaleChannel == "pre-release") {
     "hytale_channel must be \"release\" or \"pre-release\", got \"$hytaleChannel\""
 }
@@ -33,11 +33,11 @@ val trackerApiJar = siblingJar("trackerApiJar", "trackerapi/build/libs/TrackerAP
 // The Coinage api jar holds the api packages only.
 val coinageJar = siblingJar("coinageJar", "coinage/build/libs/Coinage-api-1.3.0.jar")
 val dominionJar = siblingJar("dominionJar", "dominion/build/libs/DominionFactions-0.7.1.jar")
-val featsJar = siblingJar("featsJar", "feats/build/libs/Feats-1.7.4.jar")
+val featsJar = siblingJar("featsJar", "feats/build/libs/Feats-1.7.4.jar", "feats/build/libs/Feats-1.11.0.jar")
 val chronicleJar = siblingJar("chronicleJar", "chronicle-stats/build/libs/ChronicleStats-1.5.0.jar")
-val atlasJar = siblingJar("atlasJar", "atlas/build/libs/Atlas-1.9.0.jar")
+val atlasJar = siblingJar("atlasJar", "atlas/build/libs/Atlas-1.9.0.jar", "atlas/build/libs/Atlas-1.10.0.jar")
 val lullabyJar = siblingJar("lullabyJar", "lullaby/build/libs/Lullaby-1.1.0.jar")
-val socialBridgeJar = siblingJar("socialBridgeJar", "socialbridge/build/libs/SocialBridge-0.2.0.jar")
+val socialBridgeJar = siblingJar("socialBridgeJar", "socialbridge/build/libs/SocialBridge-0.3.0.jar", "socialbridge/build/libs/SocialBridge-0.2.0.jar")
 val siblingJars = listOf(trackerApiJar, coinageJar, dominionJar, featsJar, chronicleJar, atlasJar, lullabyJar, socialBridgeJar)
 
 repositories {
